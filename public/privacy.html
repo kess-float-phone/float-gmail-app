@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 — float Gmail 服務</title>
+<style>
+body{font-family:-apple-system,"PingFang TC",sans-serif;max-width:640px;margin:48px auto;padding:0 20px;color:#222;line-height:1.8}
+h1{font-size:24px}h2{font-size:18px;margin-top:32px}
+p,li{font-size:16px}.small{font-size:14px;color:#666}
+a{color:#0b57d0}
+</style>
+</head>
+<body>
+<h1>隱私權政策</h1>
+<p class="small">最後更新：2026-12-13</p>
+
+<h2>我們收集什麼</h2>
+<p>當你授權綁定 Gmail 帳號時，我們只儲存以下資料：</p>
+<ul>
+<li><strong>帳號 email 地址</strong>（例如你的 Gmail 地址），用來識別是哪一個帳號。</li>
+<li><strong>Google OAuth refresh token</strong>：Google 發給本服務的授權憑證，用來代你向 Gmail API 讀取與寄送信件。它只存在服務端資料庫，絕不會回傳給手機 App、也不會顯示給任何人。</li>
+<li><strong>每帳號一組 appKey</strong>：手機 App 用來證明「我是這個帳號本人」的隨機金鑰。App 拿到的只有 appKey，拿不到 refresh token。</li>
+<li><strong>配對碼（pairing）</strong>：授權流程中手機與瀏覽器配對用的一次性代碼，10 分鐘後過期，授權完成即標記已使用。</li>
+</ul>
+
+<h2>我們不收集什麼</h2>
+<ul>
+<li><strong>不儲存信件內容</strong>：信件主旨、內文、附件只在你打開時即時向 Gmail 讀取，不寫入資料庫。</li>
+<li><strong>不儲存你的 Google 密碼</strong>：授權全程走 Google OAuth，你在 Google 的頁面輸入密碼，本服務碰不到。</li>
+<li><strong>不收集通訊錄、位置或其他個人資料。</strong></li>
+</ul>
+
+<h2>資料如何使用與分享</h2>
+<ul>
+<li>儲存的資料只用來提供本服務的收發信功能（列信、讀信、標記、寄信、回信）。</li>
+<li><strong>不分享、不販售、不提供給任何第三方。</strong>唯一的外部連線是 Google Gmail API 本身（讀信、寄信必須經過它）。</li>
+<li>授權範圍只有 <code>gmail.modify</code>（讀信、寄信、改標籤），不含永久刪除信件。</li>
+</ul>
+
+<h2>資料保存與刪除</h2>
+<ul>
+<li>帳號資料一直保存，直到你解除綁定。</li>
+<li>解除綁定時，本服務會先向 Google 撤銷 refresh token，再刪除資料庫裡的帳號資料。</li>
+<li>你也可以隨時到 Google 帳號設定 →「第三方存取權」撤銷授權；撤銷後本服務就再也讀不到你的信。</li>
+</ul>
+
+<h2>聯絡方式</h2>
+<p>本服務為個人自用專案。如有疑問，請聯絡服務擁有人。</p>
+
+<p><a href="/">回首頁</a></p>
+</body>
+</html>
