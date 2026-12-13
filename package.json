@@ -1,0 +1,1 @@
+{"description":"float 小手機原生 Gmail App 服務端：多帳號 Google OAuth + Gmail API，零依賴，Vercel serverless（明確檔案路由，無 catch-all、無 rewrite）。","engines":{"node":">=18"},"name":"float-gmail-app","private":true,"scripts":{"check":"for f in api/*.js lib/*.js test/*.mjs; do node --check \"$f\" || exit 1; done","test":"node test/mock-test.mjs"},"version":"1.0.0"}
